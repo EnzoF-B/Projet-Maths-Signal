@@ -5,7 +5,7 @@ What have been realised :
 * Statistic description of the data (not all the variables are continuous)
 * Identification of an annual cycle in the data
 * Frequency analysis/modeling using the Fourier transform
-* Qualitative estimation of the noise contained in the data
+* Qualitative estimation of the noise contained in the data (SNR and SNR_dB)
 
 ------------
 
@@ -15,4 +15,4 @@ Ce qui a été réalisé :
 * Description statistique des données (toutes les variables ne sont pas continues dans le temps)
 * Identification d'un cycle annuel dans les données
 * Analyse / Modélisation fréquencielle à l'aide de la transformée de Fourier
-* Estimation qualitative du bruit contenu dans les données
+* Estimation qualitative du bruit contenu dans les données (SNR et SNR_dB)
